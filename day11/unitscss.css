@@ -1,0 +1,17 @@
+/* ABSOLUTE FIXED */
+#abs{
+    border: 2px solid;
+    height: 50px;
+    width: 100px;
+    color: hotpink;
+
+}
+
+/* RELATIVE CHANGE ACC TO THE SCREEN */
+#rel{
+    border: 2px solid;
+    height: 50vh;
+    width: 50vw;
+    color: cadetblue;
+
+}

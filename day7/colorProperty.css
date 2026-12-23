@@ -1,0 +1,25 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    background-color: rgb(20,80,60);
+    background-color: rgba(38, 1, 33, 0.7);
+    background-color: hsl(301, 94%, 15%);
+    background-color: hsla(330, 91%, 45%, 0.5);
+    background-color: #49023a;
+}
+
+img{
+    height: 200px;
+    width: 200px;
+    filter: blur(10px);
+    filter: brightness(80%);
+    filter: contrast(100%);
+    filter: grayscale(0);
+    filter: hue-rotate(10deg);
+    filter: invert(10%);
+    filter: opacity(100%);
+    filter: saturate(120%);
+    filter: sepia(10%);
+    filter: drop-shadow(3px 0px 2px);
+}

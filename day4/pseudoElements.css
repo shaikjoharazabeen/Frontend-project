@@ -1,0 +1,47 @@
+p::first-letter{
+    background-color: darkviolet;
+}
+
+section::first-line{
+    background-color: darkslategrey;
+}
+
+section::after{
+    content: "hello";
+    content: "😊👍";
+    /* content: url(./Jasmine.jpg); */
+}
+
+section::before{
+    content: "hello";
+    content: "❤️👌";
+    content: url(./Jasmine.jpg);
+
+}
+
+ol>li::marker{
+    content: "→";
+} 
+
+ ol>li+li::marker{
+    content: "→";
+} 
+
+  ol>li+li+li::marker{
+    content: "→";
+}
+
+ol>li+li+li+li::marker{
+    content: "→";
+} 
+
+aside::selection{
+    background-color: bisque;
+    color: brown;
+
+}
+
+input::placeholder{
+    background-color: beige;
+    color: green;
+}

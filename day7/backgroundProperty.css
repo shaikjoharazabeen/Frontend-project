@@ -1,0 +1,27 @@
+p{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_6qQVousqNWLyHdZ8OIrzXkQ3sbOjQimELUQgo3dxDg&s=10');
+    background-size: contain;
+    background-size: cover;
+    background-size: 20%;
+    background-size: 30% 99%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-position: top center;
+    background-position: bottom center;
+    background-position: center left;
+    background-position: center right;
+    background-position: scroll;
+    background-attachment: fixed;
+    background: lightpink url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_6qQVousqNWLyHdZ8OIrzXkQ3sbOjQimELUQgo3dxDg&s=10') center 50% 80% no-repeat fixed;
+    color: brown;
+}
+
+h1{
+    color: transparent;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_6qQVousqNWLyHdZ8OIrzXkQ3sbOjQimELUQgo3dxDg&s=10') ;
+    background-position: center;
+    background-size: 600%;
+    background-clip: text;
+    font-size: 40px;
+}

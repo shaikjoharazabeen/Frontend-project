@@ -1,0 +1,66 @@
+section{
+    border: 2px solid;
+    height: 300px;
+    width: 300px;
+    position: relative;
+}
+
+div{
+border: 2px solid;
+height: 100px;
+width: 100px;
+}
+
+#d1{
+    background-color: brown;
+}
+
+#d2{
+    background-color: cornflowerblue;
+    /* position: static;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%; */
+    position: absolute;
+    right: 0%;
+    top: 0%;
+    left: 57%;
+    right: 0%;
+    bottom: 30%;
+}
+
+nav{
+    border: 2px solid;
+    height: 50px;
+    width: 500px;
+    background-color: darkmagenta;
+    position: fixed;
+    position: sticky;
+    top: 0%;
+}
+
+nav ol{
+    /* border: 2px solid; */
+    list-style: none;
+    height: 15px;
+    position: relative;
+}
+
+nav ol>li:nth-child(2){
+    position: absolute;
+    top: 0%;
+    left: 30%;
+}
+
+nav ol>li:nth-child(3){
+    position: absolute;
+    top: 0%;
+    left: 55%;
+}
+
+nav ol>li:nth-child(4){
+    position: absolute;
+    top: 0%;
+    left: 80%;
+}

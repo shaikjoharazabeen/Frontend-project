@@ -1,0 +1,38 @@
+#d1{
+    background-color: brown;
+}
+
+.d2{
+    background-color: darkorchid;
+}
+
+aside{
+    background-color: darkslategrey;
+}
+
+#d1,.d2,h3,#d4{
+    color: hotpink;
+}
+
+body{
+    background-color: aquamarine;
+}
+*{
+    background-color: darkslateblue;
+}
+
+main{
+    background-color: darkolivegreen;
+}
+
+#d5{
+    background-color: darkkhaki;
+}
+
+.d4{
+    background-color:darkseagreen;
+}
+
+#d5{
+    background-color: lightcoral;
+}

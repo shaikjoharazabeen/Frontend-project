@@ -1,0 +1,73 @@
+nav{
+    border: 2px solid;
+    display: flex;
+    height: 75px;
+    justify-content: space-between;
+    justify-content: flex-end;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    align-items: flex-end;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-direction: column;
+    align-items: center;
+    flex-direction: column-reverse;
+    flex-direction: row-reverse;
+    flex-direction: row-reverse;
+    flex-direction: column-reverse;
+    flex-direction: row;
+    flex-direction: column;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    flex-direction: column;
+    flex-direction: column-reverse;
+    flex-direction: column;
+}
+
+section{
+    border: 2px solid;
+    height: 400px;
+    width: 450px;
+    display: flex;
+    gap: 10%;
+    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    flex-wrap: wrap-reverse;
+    flex-flow: column wrap-reverse;
+    flex-flow: row wrap-reverse;
+}
+
+aside{
+    border: 2px solid;
+    height: 50px;
+    width: 50px;
+}
+
+main{
+    border: 2px solid;
+    height: 300px;
+    width: 300px;
+}
+
+article{
+    border: 2px solid;
+    height: 50px;
+    width: 50px;
+}
+
+/* #a2,#a3{
+    display: inline-flex;
+} */
+
+span{
+    border: 2px solid;
+    height: 150px;
+    width: 150px;
+    display: inline-block;
+}
+
+footer{
+    display: inline-flex;
+}

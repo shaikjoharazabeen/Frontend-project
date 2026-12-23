@@ -1,0 +1,44 @@
+/* [attribute] */
+[id]{
+    background-color:aquamarine;
+}
+[name]{
+    background-color:blueviolet;
+}
+
+/* [attribute="value"] */
+[id="d1"]
+{
+    background-color:cadetblue;
+}
+
+/* [attribute *="value"] anywhere word or char */
+[class*="g"]{
+    background-color:darkgoldenrod;
+}
+[class*="white"]{
+    background-color:darkgreen;
+}
+
+/* [attribute^="value"] starts with word */
+[class^="rose"]{
+    background-color: brown;
+}
+[class^="red"]{
+    background-color: cyan;
+}
+
+/* [attribute$="value"] ends with word */
+[class$="red"]{
+    background-color: darkorange;
+}
+
+/* [attribute~="value"] anywhere word */
+[class~="white"]{
+    background-color: deeppink;
+}
+
+/* [attribute|="value"] starts with word */
+[class|="red"]{
+    background-color: lightgreen;
+}

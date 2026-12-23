@@ -1,0 +1,108 @@
+nav{
+    border: 2px solid;
+    height: 70px;
+    /* width: 1060px; */
+    display: flex;
+    align-items: center;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    
+}
+
+#d6{
+    margin-left: auto;
+}
+
+img{
+    height: 60px;
+    /* width: 60px; */
+}
+
+nav ol{
+    /* border: 2px solid; */
+    /* width: 1000px; */
+    list-style: none;
+    display: flex;
+    gap: 3%;
+    /* justify-content: space-evenly;     */
+}
+
+#d2{
+    background-color: black;
+    color: white;
+    height: 70px;
+    padding-top: 0.3%;
+}
+
+span{
+    color: aquamarine;
+}
+
+section{
+    background-color: rgb(27, 24, 28);
+    height: 400px;
+}
+
+section img{
+    /* height: 70px; */
+    width: 150px;
+    /* padding-left: 20%; */
+}
+
+section button{
+    width: 150px;
+    background-color: rgb(27, 24, 28);
+    color: white;
+}
+
+button img{
+    height: 30px;
+    width: 50px;
+}
+
+main{
+    display: flex;
+    background-color: rgb(27, 24, 28);
+    color: white;
+    gap: 4%;
+    padding-top: 4%;
+}
+
+#d4{
+    list-style: none;
+    line-height: 25px;    
+}
+
+ol>li:hover{
+    color: rgb(1,117,80);
+    cursor: pointer;
+}
+
+#d5{
+    list-style: none;
+    line-height: 25px;
+}
+
+#d6{
+    list-style: none;
+    line-height: 25px;
+    font-size: 10px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 3%;
+}
+
+button{
+    font-size: 10px;
+    width: 60px;
+    height: 30px;
+}
+
+#d7{
+     background-color: rgb(27, 24, 28);
+     color: white;
+     height: 50px;
+     padding-left: 4%;
+     margin-top: -5%;
+}

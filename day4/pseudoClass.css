@@ -1,0 +1,106 @@
+/* Dynamic pseudo-class */
+
+a:link{
+    color:darkgoldenrod;
+}
+
+a:active{
+    color:darkmagenta;
+}
+
+a:visited{
+    color:deeppink;
+}
+
+div{
+    background-color:blanchedalmond;
+    color:brown;
+    height: 100px;
+    width:100px
+}
+
+div:hover{
+    background-color:dimgrey;
+    color:darkred;
+    height:200px;
+    width:200px
+}
+
+#inp1:focus{
+    background-color: green;
+    color: beige;
+    height: 100px;
+    width: 100px;
+}
+
+#inp2:checked{
+    accent-color: hotpink;
+    height: 100px;
+    width: 100px;
+}
+
+#inp3:checked{
+    accent-color: olivedrab;
+    color: beige;
+    height: 100px;
+    width: 100px;
+}
+
+/* Structural pseudo-class */
+
+section>h1:first-child{
+    background-color:brown;
+}
+
+section>h5:last-child{
+    background-color:darkturquoise;
+}
+
+section>h3:nth-child(2){
+    background-color: hotpink;
+}
+
+section>h3:nth-child(even){
+    background-color:indigo;
+}
+
+section>h4:nth-child(10){
+    background-color:yellow;;
+}
+
+section>h2:nth-child(3){
+    background-color:aquamarine;
+}
+
+section>h1:nth-child(even)
+{
+    background-color:forestgreen;
+}
+
+section>h2:first-of-type{
+    background-color:fuchsia;
+}
+
+section>h2:last-of-type{
+    background-color:gold;
+}
+
+section>h1:nth-child(odd){
+    background-color:khaki;
+}
+
+section>h2:first-of-type{
+    background-color:lavender;
+}
+
+section>h3:nth-last-of-type{
+    background-color:lightcoral;
+}
+
+section>h4:nth-last-of-type(2){
+    background-color:lime;
+}
+
+section>h5:nth-last-of-type(even){
+    background-color:aqua
+}

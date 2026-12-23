@@ -1,0 +1,17 @@
+div{
+    border: 3px solid;
+    padding: 50px;
+    width: 345px;
+    height: 100px;
+    color: aquamarine;
+}
+
+*{
+    margin: 0px 0px;
+    padding: 0px 0px;
+    box-sizing: content-box;
+}
+
+table,tr,td{
+    border-collapse: collapse;
+}
