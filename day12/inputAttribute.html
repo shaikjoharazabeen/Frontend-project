@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <label for="">Name<span style="color:red;"></span>*</label>
+        <input type="text" name="" id="" autofocus required placeholder="Enter your name" autocomplete="on"><br>
+        <label for="">Phone</label>
+        <input type="tel" name="" id="" minlength="10" maxlength="12"><br>
+        <label for="">Password</label>
+        <input type="password" name="" id="" pattern="[0-9]{5}" placeholder="Enter pwd number len 5"><br>
+        <input type="password" name="" id="" pattern="[A-Z]{5}" placeholder="Enter pwd number len 5"><br>
+        <input type="password" name="" id="" pattern="[a-z]{9}" placeholder="Enter pwd number len 5"><br>
+        <input type="password" name="" id="" pattern="[@ # $ % ^ &]{5}" placeholder="Enter pwd number len 5"><br>
+        <label for="">Hidden</label>
+        <input type="text" name="color" id="" hidden value="red"><br>
+        <label for="">Disabled</label>
+        <input type="text" name="" id="" disabled><br>
+        <label for="">Value</label>
+        <input type="text" name="" id="" value="web" readonly><br>
+        <label for="">Age</label>
+        <input type="number" name="" id="" min="1" max="150"><br>
+        <label for="">Upload</label>
+        <input type="file" name="" id="" accept=".txt" multiple><br>
+        <input type="checkbox" name="" id="" checked>
+        <textarea name="" id="" cols="30" rows="5"></textarea><br>
+        <select name="" id="">
+            <option value="">-select-</option>
+            <option value="">ECE</option>
+            <option value="">CSE</option>
+            <option value="">EEE</option>
+        </select>
+        <input type="text" list="data">
+        <datalist id="data">
+            <option value="CSE"></option>
+            <option value="EEE"></option>
+            <option value="Hyderabad">ECE</option>
+        </datalist>
+        <input type="submit" name="" id=""> 
+    </form>
+</body>
+</html>

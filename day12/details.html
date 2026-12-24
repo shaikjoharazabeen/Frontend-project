@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <form action="#" method="post">
+        <table cellpadding="5">
+            <tr>
+                <td>FullName</td>
+                <td>
+                    <input type="text" name="fullname" maxlength="20">
+                    (max 20 char a-z and A-Z)       
+                </td>
+            </tr>
+
+            <tr>
+                <td>LastName</td>
+                <td>
+                    <input type="text" name="lastname" maxlength="20">
+                    (max 20 char a-z and A-Z)
+                </td>
+            </tr>
+
+            <tr>
+                <td>Date of Birth</td>
+                <td>
+                    <input type="date" name="dob">
+                </td>
+            </tr>
+
+            <tr>
+                <td>GENDER</td>
+                <td>
+                    <input type="radio" name="gender" value="male"> male
+                    <input type="radio" name="gender" value="female"> female
+                </td>
+            </tr>
+
+            <tr>
+                <td>EMAIL ID</td>
+                <td>
+                    <input type="email" name="email">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Mobile No</td>
+                <td>
+                    <input type="tel" name="mobile" maxlength="10">
+                </td>
+            </tr>
+
+            <tr>
+                <td>ADDRESS</td>
+                <td>
+                    <textarea name="address" rows="6" cols="35"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>CITY</td>
+                <td>
+                    <input type="text" name="city" maxlength="20">
+                    (max 20 char a-z and A-Z)
+                </td>
+            </tr>
+
+            <tr>
+                <td>PIN CODE</td>
+                <td>
+                    <input type="text" name="pincode" maxlength="6">
+                    (6 digit number)
+                </td>
+            </tr>
+
+            <tr>
+                <td>STATE</td>
+                <td>
+                    <input type="text" name="state">
+                </td>
+            </tr>
+
+            <tr>
+                <td>COUNTRY</td>
+                <td>
+                    <input type="text" name="country">
+                </td>
+            </tr>
+
+            <tr>
+                <td valign="top">HOBBIES</td>
+                <td>
+                    <input type="checkbox" name="hobbies" value="Drawing"> Drawing
+                    <input type="checkbox" name="hobbies" value="Singing"> Singing
+                    <input type="checkbox" name="hobbies" value="Dancing"> Dancing
+                    <br>
+                    <input type="checkbox" name="hobbies" value="Others"> Others
+                    <input type="text" name="other_hobby">
+                </td>
+            </tr>
+
+            <tr>
+                <td>Qualification</td>
+                <td>
+                    <table>
+                        <tr>
+                            <th>sl.no</th>
+                            <th>Examination</th>
+                            <th>Board</th>
+                            <th>Percentage</th>
+                            <th>Year of passing</th>
+                        </tr>
+                        <tr>
+                            <td>01</td>
+                            <td>Class X</td>
+                            <td><input type="text" name="class10_board"></td>
+                            <td><input type="text" name="class10_percentage"></td>
+                            <td><input type="text" name="class10_year"></td>
+                        </tr>
+                        <tr>
+                            <td>02</td>
+                            <td>Class II</td>
+                            <td><input type="text" name="class12_board"></td>
+                            <td><input type="text" name="class12_percentage"></td>
+                            <td><input type="text" name="class12_year"></td>
+                        </tr>
+                        <tr>
+                            <td>03</td>
+                            <td>Graduation</td>
+                            <td><input type="text" name="grad_board"></td>
+                            <td><input type="text" name="grad_percentage"></td>
+                            <td><input type="text" name="grad_year"></td>
+                        </tr>
+                        <tr>
+                            <td>04</td>
+                            <td>Master</td>
+                            <td><input type="text" name="master_board"></td>
+                            <td><input type="text" name="master_percentage"></td>
+                            <td><input type="text" name="master_year"></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <tr>
+                <td>COURSES APPLIED FOR</td>
+                <td>
+                    <input type="checkbox" name="course" value="BSC"> BSC
+                    <input type="checkbox" name="course" value="B.com"> B.com
+                    <input type="checkbox" name="course" value="B.sc"> B.sc
+                    <input type="checkbox" name="course" value="B.A"> B.A
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <input type="submit" value="Submit">
+                </td>
+                <td>
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
